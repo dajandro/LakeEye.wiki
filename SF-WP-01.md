@@ -8,4 +8,4 @@ Related scripts: /scripts/collection/
 ## Available parameters
 * Release date
 ## File type and format of downloaded data
-* NC files
+* Multi-band netCDF4
